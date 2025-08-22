@@ -167,10 +167,10 @@ public class Chatgpt extends JFrame implements ActionListener {
                 double x = parseTerm();
                 for (;;) {
                     if (eat('+')) {
-                        x += parseTerm(); 
-                    }else if (eat('-')) {
-                        x -= parseTerm(); 
-                    }else {
+                        x += parseTerm();
+                    } else if (eat('-')) {
+                        x -= parseTerm();
+                    } else {
                         return x;
                     }
                 }
@@ -180,10 +180,10 @@ public class Chatgpt extends JFrame implements ActionListener {
                 double x = parseFactor();
                 for (;;) {
                     if (eat('*')) {
-                        x *= parseFactor(); 
-                    }else if (eat('/')) {
-                        x /= parseFactor(); 
-                    }else {
+                        x *= parseFactor();
+                    } else if (eat('/')) {
+                        x /= parseFactor();
+                    } else {
                         return x;
                     }
                 }
